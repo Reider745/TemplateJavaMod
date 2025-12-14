@@ -1,0 +1,32 @@
+{
+	"$schema": "../schemas/make.schema.json",
+	"info": {
+		"name": "Sample Java Mod",
+		"description": "This is sample description",
+		"author": "Unknown",
+		"version": "1.0",
+		"icon": "mod_icon.png"
+	},
+	"api": "CoreEngine",
+	"gradle": {
+		"build": "build"
+	},
+	"java": {
+		"configurable": true
+	},
+	"resources": [],
+	"sources": [
+		{
+			"source": "launcher.js",
+			"type": "launcher",
+			"language": "javascript"
+		}
+	],
+	"compile": [
+		{
+			"source": "java/*",
+			"type": "java"
+		}
+	],
+	"additional": []
+}
